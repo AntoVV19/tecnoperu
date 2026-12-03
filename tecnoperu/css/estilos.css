@@ -1,0 +1,21 @@
+:root{--azul:#1d4ed8;--osc:#0f172a;--gris:#f1f5f9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--osc);line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 5%;background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0}
+header img{height:40px}
+nav a{margin-left:20px;text-decoration:none;color:var(--osc);font-weight:600}
+nav a:hover,nav a.activo{color:var(--azul)}
+.hero{background:var(--osc);color:#fff;text-align:center;padding:80px 5%}
+.hero h1{font-size:2.4rem;margin-bottom:12px}
+.btn{display:inline-block;margin-top:20px;padding:12px 28px;background:var(--azul);color:#fff;border:0;border-radius:8px;text-decoration:none;font-size:1rem;cursor:pointer}
+section{padding:50px 5%;max-width:1100px;margin:auto}
+h2{margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--gris);border-radius:12px;overflow:hidden}
+.card img{width:100%;display:block}
+.card div{padding:16px}
+.precio{color:var(--azul);font-weight:700;font-size:1.2rem}
+form{display:grid;gap:14px;max-width:520px}
+input,textarea{padding:10px;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
+#msg{margin-top:14px;font-weight:700;color:#0f766e}
+footer{background:var(--osc);color:#cbd5e1;text-align:center;padding:24px 5%}
